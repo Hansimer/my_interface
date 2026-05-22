@@ -1,0 +1,36 @@
+[0.011s] Invoking command in '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces': CMAKE_PREFIX_PATH=/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package:/opt/ros/foxy /usr/bin/cmake /home/hsm/ros2_wk/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/hsm/ros2_wk/my_interfaces/install/my_interfaces
+[0.176s] -- The C compiler identification is GNU 9.4.0
+[0.307s] -- The CXX compiler identification is GNU 9.4.0
+[0.316s] -- Check for working C compiler: /usr/bin/cc
+[0.395s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.398s] -- Detecting C compiler ABI info
+[0.511s] -- Detecting C compiler ABI info - done
+[0.538s] -- Detecting C compile features
+[0.539s] -- Detecting C compile features - done
+[0.545s] -- Check for working CXX compiler: /usr/bin/c++
+[0.637s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.638s] -- Detecting CXX compiler ABI info
+[0.713s] -- Detecting CXX compiler ABI info - done
+[0.726s] -- Detecting CXX compile features
+[0.727s] -- Detecting CXX compile features - done
+[0.729s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.757s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.757s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.992s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[0.996s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.004s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.099s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[1.129s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.221s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.256s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[1.336s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:93 (message):
+[1.336s]   rosidl_generate_interfaces() the passed file 'msg/StudentInfo.msg' doesn't
+[1.336s]   exist relative to the CMAKE_CURRENT_SOURCE_DIR
+[1.336s]   '/home/hsm/ros2_wk/my_interfaces'
+[1.336s] Call Stack (most recent call first):
+[1.336s]   CMakeLists.txt:37 (rosidl_generate_interfaces)
+[1.336s] 
+[1.336s] 
+[1.337s] -- Configuring incomplete, errors occurred!
+[1.337s] See also "/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/CMakeFiles/CMakeOutput.log".
+[1.343s] Invoked command in '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces' returned '1': CMAKE_PREFIX_PATH=/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package:/opt/ros/foxy /usr/bin/cmake /home/hsm/ros2_wk/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/hsm/ros2_wk/my_interfaces/install/my_interfaces

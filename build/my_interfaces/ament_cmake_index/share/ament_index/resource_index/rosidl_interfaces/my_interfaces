@@ -1,0 +1,6 @@
+msg/MsgInfoAxisStatues.idl
+msg/MsgInfoAxisStatues.msg
+srv/SrvMoveAxis.idl
+srv/SrvMoveAxis.srv
+srv/SrvMoveAxis_Request.msg
+srv/SrvMoveAxis_Response.msg

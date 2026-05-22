@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from my_interfaces/msg/MsgInfoAxisStatues.msg
+// generated code does not contain a copyright notice
+
+
+module my_interfaces {
+  module msg {
+    struct MsgInfoAxisStatues {
+      int8 id;
+
+      string name;
+
+      int16 ctrlword;
+
+      int16 staword;
+
+      float actpos;
+
+      float aimpos;
+
+      float actvel;
+
+      float aimvel;
+    };
+  };
+};

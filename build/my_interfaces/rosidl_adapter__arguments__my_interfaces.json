@@ -1,0 +1,7 @@
+{
+  "package_name": "my_interfaces",
+  "non_idl_tuples": [
+    "/home/hsm/ros2_wk/my_interfaces:msg/MsgInfoAxisStatues.msg",
+    "/home/hsm/ros2_wk/my_interfaces:srv/SrvMoveAxis.srv"
+  ]
+}

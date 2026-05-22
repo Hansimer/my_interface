@@ -1,0 +1,302 @@
+[0.000000] (-) TimerEvent: {}
+[0.000365] (my_interfaces) JobQueued: {'identifier': 'my_interfaces', 'dependencies': OrderedDict()}
+[0.001051] (my_interfaces) JobStarted: {'identifier': 'my_interfaces'}
+[0.008913] (my_interfaces) JobProgress: {'identifier': 'my_interfaces', 'progress': 'cmake'}
+[0.010037] (my_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/hsm/ros2_wk/my_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/hsm/ros2_wk/my_interfaces/install/my_interfaces'], 'cwd': '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'hsm'), ('SSH_CLIENT', '192.168.20.246 10039 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('BROWSER', '/home/hsm/.vscode-server/cli/servers/Stable-0958016b2af9f09bb4257e0df4a95e2f90590f9f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hsm'), ('OLDPWD', '/home/hsm/ros2_wk'), ('TERM_PROGRAM_VERSION', '1.120.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a2a8f423-c6c0-4990-93cd-4c0207af2cf5.sock'), ('ROS_PYTHON_VERSION', '3'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'hsm'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hsm/.local/bin:/home/hsm/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hsm/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hsm/.vscode-server/cli/servers/Stable-0958016b2af9f09bb4257e0df4a95e2f90590f9f/server/bin/remote-cli:/home/hsm/.local/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-7c9b6dac3fc4cea0.txt'), ('LANG', 'zh_CN.UTF-8'), ('PYTHONSTARTUP', '/home/hsm/.vscode-server/data/User/workspaceStorage/10d38f2eaf93507c1217016a26b6cc75/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces'), ('SSH_CONNECTION', '192.168.20.246 10039 192.168.20.112 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package:/opt/ros/foxy')]), 'shell': False}
+[0.025746] (my_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[0.048528] (my_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[0.048688] (my_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.100016] (-) TimerEvent: {}
+[0.200300] (-) TimerEvent: {}
+[0.249034] (my_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)\n'}
+[0.251329] (my_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.255125] (my_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[0.300414] (-) TimerEvent: {}
+[0.395925] (my_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.400514] (-) TimerEvent: {}
+[0.422097] (my_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)\n'}
+[0.500632] (-) TimerEvent: {}
+[0.510129] (my_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") \n'}
+[0.587887] (my_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)\n'}
+[0.600738] (-) TimerEvent: {}
+[0.690060] (my_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.699096] (my_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.700841] (-) TimerEvent: {}
+[0.723530] (my_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[0.725164] (my_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)\n'}
+[0.754176] (my_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[0.754371] (my_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.754459] (my_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8\n'}
+[0.754538] (my_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.8.so\n'}
+[0.776547] (my_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[0.800959] (-) TimerEvent: {}
+[0.821923] (my_interfaces) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[0.830253] (my_interfaces) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.832082] (my_interfaces) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_generator_c>;/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_generator_c;/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_generator_cpp;/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_typesupport_fastrtps_c;/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_typesupport_fastrtps_cpp;$<BUILD_INTERFACE:/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_typesupport_c>;$<BUILD_INTERFACE:/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_generator_cpp>;/home/hsm/ros2_wk/my_interfaces/build/my_interfaces/rosidl_generator_py\n'}
+[0.832218] (my_interfaces) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.840217] (my_interfaces) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[0.840339] (my_interfaces) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[0.841881] (my_interfaces) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.844508] (my_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.846114] (my_interfaces) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257\n"}
+[0.854316] (my_interfaces) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.854437] (my_interfaces) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.855950] (my_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.865485] (my_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.899000] (my_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[0.901059] (-) TimerEvent: {}
+[0.910764] (my_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/hsm/ros2_wk/my_interfaces/build/my_interfaces\n'}
+[0.916627] (my_interfaces) CommandEnded: {'returncode': 0}
+[0.917288] (my_interfaces) JobProgress: {'identifier': 'my_interfaces', 'progress': 'build'}
+[0.919247] (my_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'hsm'), ('SSH_CLIENT', '192.168.20.246 10039 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('BROWSER', '/home/hsm/.vscode-server/cli/servers/Stable-0958016b2af9f09bb4257e0df4a95e2f90590f9f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hsm'), ('OLDPWD', '/home/hsm/ros2_wk'), ('TERM_PROGRAM_VERSION', '1.120.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a2a8f423-c6c0-4990-93cd-4c0207af2cf5.sock'), ('ROS_PYTHON_VERSION', '3'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'hsm'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hsm/.local/bin:/home/hsm/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hsm/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hsm/.vscode-server/cli/servers/Stable-0958016b2af9f09bb4257e0df4a95e2f90590f9f/server/bin/remote-cli:/home/hsm/.local/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-7c9b6dac3fc4cea0.txt'), ('LANG', 'zh_CN.UTF-8'), ('PYTHONSTARTUP', '/home/hsm/.vscode-server/data/User/workspaceStorage/10d38f2eaf93507c1217016a26b6cc75/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces'), ('SSH_CONNECTION', '192.168.20.246 10039 192.168.20.112 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package:/opt/ros/foxy')]), 'shell': False}
+[0.956194] (my_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[0.956390] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__cpp\x1b[0m\n'}
+[0.966247] (my_interfaces) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.001182] (-) TimerEvent: {}
+[1.101464] (-) TimerEvent: {}
+[1.201727] (-) TimerEvent: {}
+[1.296117] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_generator_c\x1b[0m\n'}
+[1.301839] (-) TimerEvent: {}
+[1.303655] (my_interfaces) StdoutLine: {'line': b'[  5%] Built target my_interfaces__cpp\n'}
+[1.309779] (my_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces/msg/detail/msg_info_axis_statues__functions.c.o\x1b[0m\n'}
+[1.310009] (my_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces/srv/detail/srv_move_axis__functions.c.o\x1b[0m\n'}
+[1.312786] (my_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.312962] (my_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.313166] (my_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.384371] (my_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libmy_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[1.401961] (-) TimerEvent: {}
+[1.417369] (my_interfaces) StdoutLine: {'line': b'[ 20%] Built target my_interfaces__rosidl_generator_c\n'}
+[1.426728] (my_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[1.427006] (my_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.502081] (-) TimerEvent: {}
+[1.570383] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_cpp\x1b[0m\n'}
+[1.584909] (my_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces/msg/msg_info_axis_statues__type_support.cpp.o\x1b[0m\n'}
+[1.585209] (my_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces/srv/srv_move_axis__type_support.cpp.o\x1b[0m\n'}
+[1.602205] (-) TimerEvent: {}
+[1.605093] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[1.624084] (my_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces/srv/detail/srv_move_axis__type_support.cpp.o\x1b[0m\n'}
+[1.628751] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[1.632924] (my_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces/msg/detail/msg_info_axis_statues__type_support.cpp.o\x1b[0m\n'}
+[1.656344] (my_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_info_axis_statues__type_support.cpp.o\x1b[0m\n'}
+[1.660661] (my_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/dds_fastrtps/srv_move_axis__type_support.cpp.o\x1b[0m\n'}
+[1.689961] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_c\x1b[0m\n'}
+[1.702321] (-) TimerEvent: {}
+[1.719064] (my_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces/msg/msg_info_axis_statues__type_support.cpp.o\x1b[0m\n'}
+[1.743326] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[1.756230] (my_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces/msg/detail/msg_info_axis_statues__type_support.c.o\x1b[0m\n'}
+[1.795735] (my_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces/srv/detail/srv_move_axis__type_support.c.o\x1b[0m\n'}
+[1.802421] (-) TimerEvent: {}
+[1.835802] (my_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking C shared library libmy_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[1.840938] (my_interfaces) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces/srv/srv_move_axis__type_support.cpp.o\x1b[0m\n'}
+[1.902529] (-) TimerEvent: {}
+[1.922413] (my_interfaces) StdoutLine: {'line': b'[ 53%] Built target my_interfaces__rosidl_typesupport_introspection_c\n'}
+[1.935216] (my_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[1.963333] (my_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[1.976051] (my_interfaces) StdoutLine: {'line': b'[ 58%] Built target my_interfaces__rosidl_typesupport_c\n'}
+[1.980588] (my_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[2.002668] (-) TimerEvent: {}
+[2.003583] (my_interfaces) StdoutLine: {'line': b'[ 61%] Built target my_interfaces__rosidl_typesupport_cpp\n'}
+[2.041629] (my_interfaces) StdoutLine: {'line': b'[ 61%] Built target my_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[2.102762] (-) TimerEvent: {}
+[2.156864] (my_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[2.202859] (-) TimerEvent: {}
+[2.237014] (my_interfaces) StdoutLine: {'line': b'[ 64%] Built target my_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[2.246304] (my_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.302969] (-) TimerEvent: {}
+[2.403231] (-) TimerEvent: {}
+[2.503493] (-) TimerEvent: {}
+[2.545476] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[2.562151] (my_interfaces) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces/msg/detail/msg_info_axis_statues__type_support_c.cpp.o\x1b[0m\n'}
+[2.562332] (my_interfaces) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces/srv/detail/srv_move_axis__type_support_c.cpp.o\x1b[0m\n'}
+[2.603639] (-) TimerEvent: {}
+[2.703983] (-) TimerEvent: {}
+[2.804267] (-) TimerEvent: {}
+[2.904555] (-) TimerEvent: {}
+[2.945935] (my_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.004681] (-) TimerEvent: {}
+[3.025194] (my_interfaces) StdoutLine: {'line': b'[ 74%] Built target my_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[3.034204] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces\x1b[0m\n'}
+[3.043628] (my_interfaces) StdoutLine: {'line': b'[ 74%] Built target my_interfaces\n'}
+[3.052767] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__py\x1b[0m\n'}
+[3.062283] (my_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[3.104794] (-) TimerEvent: {}
+[3.205054] (-) TimerEvent: {}
+[3.305323] (-) TimerEvent: {}
+[3.405578] (-) TimerEvent: {}
+[3.505843] (-) TimerEvent: {}
+[3.606101] (-) TimerEvent: {}
+[3.706379] (-) TimerEvent: {}
+[3.718215] (my_interfaces) StdoutLine: {'line': b'[ 76%] Built target my_interfaces__py\n'}
+[3.727489] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__python\x1b[0m\n'}
+[3.768642] (my_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__python.dir/rosidl_generator_py/my_interfaces/srv/_srv_move_axis_s.c.o\x1b[0m\n'}
+[3.768825] (my_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__python.dir/rosidl_generator_py/my_interfaces/msg/_msg_info_axis_statues_s.c.o\x1b[0m\n'}
+[3.806502] (-) TimerEvent: {}
+[3.874483] (my_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_interfaces/libmy_interfaces__python.so\x1b[0m\n'}
+[3.906630] (-) TimerEvent: {}
+[3.911478] (my_interfaces) StdoutLine: {'line': b'[ 84%] Built target my_interfaces__python\n'}
+[3.921074] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[3.921247] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[3.921337] (my_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target my_interfaces__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[3.938260] (my_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.938442] (my_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.938538] (my_interfaces) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[4.006719] (-) TimerEvent: {}
+[4.025336] (my_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_interfaces/my_interfaces_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[4.025528] (my_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_interfaces/my_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[4.026136] (my_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library rosidl_generator_py/my_interfaces/my_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so\x1b[0m\n'}
+[4.057947] (my_interfaces) StdoutLine: {'line': b'[100%] Built target my_interfaces__rosidl_typesupport_c__pyext\n'}
+[4.058142] (my_interfaces) StdoutLine: {'line': b'[100%] Built target my_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[4.087242] (my_interfaces) StdoutLine: {'line': b'[100%] Built target my_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[4.098356] (my_interfaces) CommandEnded: {'returncode': 0}
+[4.099120] (my_interfaces) JobProgress: {'identifier': 'my_interfaces', 'progress': 'install'}
+[4.106819] (-) TimerEvent: {}
+[4.109740] (my_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces'], 'cwd': '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'hsm'), ('SSH_CLIENT', '192.168.20.246 10039 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('BROWSER', '/home/hsm/.vscode-server/cli/servers/Stable-0958016b2af9f09bb4257e0df4a95e2f90590f9f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hsm'), ('OLDPWD', '/home/hsm/ros2_wk'), ('TERM_PROGRAM_VERSION', '1.120.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a2a8f423-c6c0-4990-93cd-4c0207af2cf5.sock'), ('ROS_PYTHON_VERSION', '3'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'hsm'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hsm/.local/bin:/home/hsm/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hsm/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hsm/.vscode-server/cli/servers/Stable-0958016b2af9f09bb4257e0df4a95e2f90590f9f/server/bin/remote-cli:/home/hsm/.local/bin:/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/hsm/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-7c9b6dac3fc4cea0.txt'), ('LANG', 'zh_CN.UTF-8'), ('PYTHONSTARTUP', '/home/hsm/.vscode-server/data/User/workspaceStorage/10d38f2eaf93507c1217016a26b6cc75/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hsm/ros2_wk/my_interfaces/build/my_interfaces'), ('SSH_CONNECTION', '192.168.20.246 10039 192.168.20.112 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hsm/ros2_wk/modbus_server_package/install/modbus_server_package:/opt/ros/foxy')]), 'shell': False}
+[4.118278] (my_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.118522] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/ament_index/resource_index/rosidl_interfaces/my_interfaces\n'}
+[4.118654] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces\n'}
+[4.118738] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg\n'}
+[4.118936] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail\n'}
+[4.119218] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__functions.c\n'}
+[4.119341] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__struct.h\n'}
+[4.119428] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__functions.h\n'}
+[4.119570] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__type_support.h\n'}
+[4.119669] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[4.119747] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/msg_info_axis_statues.h\n'}
+[4.119837] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv\n'}
+[4.119913] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail\n'}
+[4.119990] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__functions.c\n'}
+[4.120067] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__functions.h\n'}
+[4.120177] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__struct.h\n'}
+[4.120251] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__type_support.h\n'}
+[4.120336] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/srv_move_axis.h\n'}
+[4.120412] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/environment/library_path.sh\n'}
+[4.120485] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/environment/library_path.dsv\n'}
+[4.120576] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_generator_c.so\n'}
+[4.120691] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_generator_c.so" to ""\n'}
+[4.120781] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces\n'}
+[4.120887] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg\n'}
+[4.120964] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail\n'}
+[4.121054] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__rosidl_typesupport_fastrtps_c.h\n'}
+[4.121132] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[4.121208] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv\n'}
+[4.121288] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail\n'}
+[4.121361] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__rosidl_typesupport_fastrtps_c.h\n'}
+[4.121465] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[4.121577] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[4.121669] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces\n'}
+[4.121759] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg\n'}
+[4.121865] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail\n'}
+[4.121956] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/dds_fastrtps\n'}
+[4.122031] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.122120] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[4.122193] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv\n'}
+[4.122266] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail\n'}
+[4.122338] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/dds_fastrtps\n'}
+[4.122426] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.122530] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[4.122640] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[4.122717] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces\n'}
+[4.122812] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg\n'}
+[4.122901] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail\n'}
+[4.123003] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__type_support.c\n'}
+[4.123094] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__rosidl_typesupport_introspection_c.h\n'}
+[4.123169] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[4.123244] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv\n'}
+[4.123356] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail\n'}
+[4.123435] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__rosidl_typesupport_introspection_c.h\n'}
+[4.123510] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__type_support.c\n'}
+[4.123583] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[4.123689] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[4.123806] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_c.so\n'}
+[4.124078] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[4.124203] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces\n'}
+[4.124312] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg\n'}
+[4.124405] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail\n'}
+[4.124499] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__builder.hpp\n'}
+[4.124603] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__type_support.hpp\n'}
+[4.124707] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__struct.hpp\n'}
+[4.124799] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__traits.hpp\n'}
+[4.124924] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/msg_info_axis_statues.hpp\n'}
+[4.125018] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[4.125115] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv\n'}
+[4.125218] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail\n'}
+[4.125317] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__struct.hpp\n'}
+[4.125408] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__traits.hpp\n'}
+[4.125509] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__builder.hpp\n'}
+[4.125600] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__type_support.hpp\n'}
+[4.125674] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/srv_move_axis.hpp\n'}
+[4.125748] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces\n'}
+[4.125849] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg\n'}
+[4.125923] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail\n'}
+[4.125997] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.126070] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/msg/detail/msg_info_axis_statues__type_support.cpp\n'}
+[4.126161] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv\n'}
+[4.126235] (my_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail\n'}
+[4.126329] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__type_support.cpp\n'}
+[4.126403] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/include/my_interfaces/srv/detail/srv_move_axis__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.126476] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[4.126569] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[4.126682] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_cpp.so\n'}
+[4.126758] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[4.126851] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/environment/pythonpath.sh\n'}
+[4.126926] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/environment/pythonpath.dsv\n'}
+[4.127016] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/__init__.py\n'}
+[4.158819] (my_interfaces) StdoutLine: {'line': b"Compiling '/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/__init__.py'...\n"}
+[4.162602] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/msg\n'}
+[4.162768] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/msg/_msg_info_axis_statues.py\n'}
+[4.162861] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/msg/_msg_info_axis_statues_s.c\n'}
+[4.162990] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/msg/__init__.py\n'}
+[4.163070] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/srv\n'}
+[4.163192] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/srv/_srv_move_axis_s.c\n'}
+[4.163270] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/srv/__init__.py\n'}
+[4.163352] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/srv/_srv_move_axis.py\n'}
+[4.163507] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so\n'}
+[4.163919] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so" to ""\n'}
+[4.164156] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so\n'}
+[4.164697] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so" to ""\n'}
+[4.164938] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so\n'}
+[4.165344] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/python3.8/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so" to ""\n'}
+[4.165573] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__python.so\n'}
+[4.165768] (my_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/hsm/ros2_wk/my_interfaces/install/my_interfaces/lib/libmy_interfaces__python.so" to ""\n'}
+[4.165975] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/msg/MsgInfoAxisStatues.idl\n'}
+[4.166111] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/srv/SrvMoveAxis.idl\n'}
+[4.166202] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/msg/MsgInfoAxisStatues.msg\n'}
+[4.166317] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/srv/SrvMoveAxis.srv\n'}
+[4.166399] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/srv/SrvMoveAxis_Request.msg\n'}
+[4.166500] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/srv/SrvMoveAxis_Response.msg\n'}
+[4.166665] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/ament_index/resource_index/package_run_dependencies/my_interfaces\n'}
+[4.166892] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/ament_index/resource_index/parent_prefix_path/my_interfaces\n'}
+[4.167036] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/environment/ament_prefix_path.sh\n'}
+[4.167157] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/environment/ament_prefix_path.dsv\n'}
+[4.167278] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/environment/path.sh\n'}
+[4.167398] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/environment/path.dsv\n'}
+[4.167525] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/local_setup.bash\n'}
+[4.167630] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/local_setup.sh\n'}
+[4.167725] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/local_setup.zsh\n'}
+[4.167824] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/local_setup.dsv\n'}
+[4.167928] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/package.dsv\n'}
+[4.168146] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/ament_index/resource_index/packages/my_interfaces\n'}
+[4.168340] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_generator_cExport.cmake\n'}
+[4.168500] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[4.168694] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[4.168846] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[4.169027] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[4.169181] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[4.169291] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_generator_cppExport.cmake\n'}
+[4.169469] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[4.169581] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[4.169756] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[4.169916] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[4.170085] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[4.170295] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[4.170417] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[4.170545] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[4.170666] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[4.170747] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[4.170840] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[4.170974] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfacesConfig.cmake\n'}
+[4.171094] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/cmake/my_interfacesConfig-version.cmake\n'}
+[4.171199] (my_interfaces) StdoutLine: {'line': b'-- Installing: /home/hsm/ros2_wk/my_interfaces/install/my_interfaces/share/my_interfaces/package.xml\n'}
+[4.173180] (my_interfaces) CommandEnded: {'returncode': 0}
+[4.197719] (my_interfaces) JobEnded: {'identifier': 'my_interfaces', 'rc': 0}
+[4.198408] (-) EventReactorShutdown: {}
