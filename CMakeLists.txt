@@ -40,6 +40,7 @@ endif()
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/MsgInfoAxisStatues.msg"
   "msg/MsgJointStateCmd.msg"
+  "msg/MsgInfoLedCmd.msg"
   "srv/SrvMoveAxis.srv"
   "srv/SrvServoCmd.srv"
   "action/ActMotorCmd.action"
