@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from my_interfaces/srv/SrvMoveAxis.srv
+// generated code does not contain a copyright notice
+
+
+module my_interfaces {
+  module srv {
+    struct SrvMoveAxis_Request {
+      uint8 id;
+
+      string name;
+    };
+    struct SrvMoveAxis_Response {
+      uint16 statues;
+    };
+  };
+};

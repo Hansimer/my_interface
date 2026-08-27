@@ -1,0 +1,13 @@
+Package: ros-humble-my-interfaces-dbgsym
+Package-Type: ddeb
+Source: ros-humble-my-interfaces
+Version: 0.0.0-0jammy
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: "hsm" <137196922@qq.com>
+Installed-Size: 1079
+Depends: ros-humble-my-interfaces (= 0.0.0-0jammy)
+Section: debug
+Priority: optional
+Description: debug symbols for ros-humble-my-interfaces
+Build-Ids: 05c12a60ee0f570286559266fe60e2895fc2d70e 1e63d85885689057a063238fdbae0eb48f93d1cf 37bcd549891d8cf4534aac1b182fee94d3e2057d 4abb3cee85d1f4197c2aec74a3f4385a52702125 6da1d8e53baa00362c38d2652426705935cad51e 7e64643c895a8d0f58775a81848f87dfec82b376 829e1dd998698301b9341318cbb2d3821dc11bea 894255cc30224a26c150c2a5a2a10bdb0c4c5a39 96ec8885e5a861e472bdb1bcbf13273f29d63324 b94cb81c27ec1bbd5d4359afb75ae7cd136ba092 ba6c9f8505100eb127e2fa8713346ae60c6046fb dc13b55987d602bdcc03797590257bd4d72081ff

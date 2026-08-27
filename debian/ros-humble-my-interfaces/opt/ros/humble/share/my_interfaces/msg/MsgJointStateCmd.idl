@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from my_interfaces/msg/MsgJointStateCmd.msg
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/JointState.idl"
+
+module my_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Include JointState message")
+    struct MsgJointStateCmd {
+      sensor_msgs::msg::JointState joint_state;
+
+      uint8 commanding;
+
+      uint8 errid;
+
+      boolean bbusy;
+
+      boolean bdone;
+
+      uint16 req;
+
+      string info;
+    };
+  };
+};

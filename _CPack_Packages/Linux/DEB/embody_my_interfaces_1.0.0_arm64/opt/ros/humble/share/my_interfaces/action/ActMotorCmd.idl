@@ -1,0 +1,64 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from my_interfaces/action/ActMotorCmd.action
+// generated code does not contain a copyright notice
+
+
+module my_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal：下发伺服运动指令")
+    struct ActMotorCmd_Goal {
+      @verbatim (language="comment", text=
+        "运动模式：pos点位 / vel速度 / home回零")
+      string mode;
+
+      @verbatim (language="comment", text=
+        "目标位置 rad")
+      double target_pos;
+
+      @verbatim (language="comment", text=
+        "目标速度 rad/s")
+      double target_vel;
+
+      @verbatim (language="comment", text=
+        "加速度 rad/s²")
+      double acc;
+
+      @verbatim (language="comment", text=
+        "是否立即执行")
+      boolean execute;
+
+      @verbatim (language="comment", text=
+        "运动超时时间")
+      double timeout;
+    };
+    @verbatim (language="comment", text=
+      "Result：运动结束返回结果")
+    struct ActMotorCmd_Result {
+      boolean success;
+
+      string msg;
+
+      double final_pos;
+    };
+    @verbatim (language="comment", text=
+      "Feedback：实时反馈（循环推送）")
+    struct ActMotorCmd_Feedback {
+      @verbatim (language="comment", text=
+        "当前伺服位置")
+      double current_pos;
+
+      @verbatim (language="comment", text=
+        "当前速度")
+      double current_vel;
+
+      @verbatim (language="comment", text=
+        "运动进度 0~1")
+      double progress;
+
+      @verbatim (language="comment", text=
+        "阶段：moving / stop / done")
+      string stage;
+    };
+  };
+};

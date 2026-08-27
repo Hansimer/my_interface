@@ -1,0 +1,6 @@
+/home/nvidia/workplace/src/my_interface/.obj-aarch64-linux-gnu/rosidl_adapter/my_interfaces:msg/MsgInfoAxisStatues.idl
+/home/nvidia/workplace/src/my_interface/.obj-aarch64-linux-gnu/rosidl_adapter/my_interfaces:msg/MsgJointStateCmd.idl
+/home/nvidia/workplace/src/my_interface/.obj-aarch64-linux-gnu/rosidl_adapter/my_interfaces:msg/MsgInfoLedCmd.idl
+/home/nvidia/workplace/src/my_interface/.obj-aarch64-linux-gnu/rosidl_adapter/my_interfaces:srv/SrvMoveAxis.idl
+/home/nvidia/workplace/src/my_interface/.obj-aarch64-linux-gnu/rosidl_adapter/my_interfaces:srv/SrvServoCmd.idl
+/home/nvidia/workplace/src/my_interface/.obj-aarch64-linux-gnu/rosidl_adapter/my_interfaces:action/ActMotorCmd.idl

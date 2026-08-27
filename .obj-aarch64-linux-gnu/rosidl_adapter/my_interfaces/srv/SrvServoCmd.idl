@@ -1,0 +1,31 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from my_interfaces/srv/SrvServoCmd.srv
+// generated code does not contain a copyright notice
+
+
+module my_interfaces {
+  module srv {
+    struct SrvServoCmd_Request {
+      string master_name;
+
+      uint8 node_id;
+
+      uint8 command_id;
+
+      uint32 seq;
+
+      float aim_pos;
+
+      float aim_vel;
+
+      float dec;
+    };
+    struct SrvServoCmd_Response {
+      uint16 statues;
+
+      float act_pos;
+
+      uint8 errid;
+    };
+  };
+};

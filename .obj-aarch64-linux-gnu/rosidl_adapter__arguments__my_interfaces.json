@@ -1,0 +1,11 @@
+{
+  "package_name": "my_interfaces",
+  "non_idl_tuples": [
+    "/home/nvidia/workplace/src/my_interface:msg/MsgInfoAxisStatues.msg",
+    "/home/nvidia/workplace/src/my_interface:msg/MsgJointStateCmd.msg",
+    "/home/nvidia/workplace/src/my_interface:msg/MsgInfoLedCmd.msg",
+    "/home/nvidia/workplace/src/my_interface:srv/SrvMoveAxis.srv",
+    "/home/nvidia/workplace/src/my_interface:srv/SrvServoCmd.srv",
+    "/home/nvidia/workplace/src/my_interface:action/ActMotorCmd.action"
+  ]
+}

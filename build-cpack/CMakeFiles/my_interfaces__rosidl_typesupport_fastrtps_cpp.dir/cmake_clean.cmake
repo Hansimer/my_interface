@@ -1,0 +1,33 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/action/detail/dds_fastrtps/act_motor_cmd__type_support.cpp.o"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/action/detail/dds_fastrtps/act_motor_cmd__type_support.cpp.o.d"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_info_axis_statues__type_support.cpp.o"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_info_axis_statues__type_support.cpp.o.d"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_info_led_cmd__type_support.cpp.o"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_info_led_cmd__type_support.cpp.o.d"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_joint_state_cmd__type_support.cpp.o"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_joint_state_cmd__type_support.cpp.o.d"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/dds_fastrtps/srv_move_axis__type_support.cpp.o"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/dds_fastrtps/srv_move_axis__type_support.cpp.o.d"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/dds_fastrtps/srv_servo_cmd__type_support.cpp.o"
+  "CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/dds_fastrtps/srv_servo_cmd__type_support.cpp.o.d"
+  "libmy_interfaces__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libmy_interfaces__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/action/detail/act_motor_cmd__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/action/detail/dds_fastrtps/act_motor_cmd__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_info_axis_statues__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_info_led_cmd__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/dds_fastrtps/msg_joint_state_cmd__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/msg_info_axis_statues__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/msg_info_led_cmd__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/msg/detail/msg_joint_state_cmd__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/dds_fastrtps/srv_move_axis__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/dds_fastrtps/srv_servo_cmd__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/srv_move_axis__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/srv_servo_cmd__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

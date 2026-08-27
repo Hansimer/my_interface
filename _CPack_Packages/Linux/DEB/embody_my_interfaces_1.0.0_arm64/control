@@ -1,0 +1,10 @@
+Architecture: arm64
+Depends: libc6, libgcc-s1, libpython3.10, libstdc++6, ros-humble-fastcdr, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs
+Description: my_interfaces: custom ROS2 interfaces (msg/srv/action)
+Maintainer: hsm <137196922@qq.com>
+Package: embody_my_interfaces
+Priority: optional
+Section: devel
+Version: 1.0.0
+Installed-Size: 2299
+
